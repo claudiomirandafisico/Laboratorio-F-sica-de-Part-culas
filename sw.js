@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lab-particulas-v3';
+const CACHE_NAME = 'lab-particulas-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -27,7 +27,6 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
-
   const isNav = req.mode === 'navigate' || (req.headers.get('accept') || '').indexOf('text/html') !== -1;
   if (isNav) {
     event.respondWith(
@@ -41,7 +40,6 @@ self.addEventListener('fetch', (event) => {
     );
     return;
   }
-
   event.respondWith(
     caches.match(req).then((cached) => {
       if (cached) return cached;

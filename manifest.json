@@ -1,8 +1,8 @@
 {
   "id": "./index.html",
-  "name": "Laboratorio de Física de Partículas y Cuántica",
+  "name": "Laboratorio de introducción a la física de partículas y cuántica",
   "short_name": "Lab Partículas",
-  "description": "Simulador interactivo y guiado de Cuerpo Negro, Cuántica, Átomo de Bohr, Modelo Estándar, Cámara de Niebla, Práctica/Examen 1.0–7.0 y Bitácora PDF.",
+  "description": "Laboratorio de introducción a la física de partículas y cuántica — Estudiante: Claudio Miranda Obreque.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
