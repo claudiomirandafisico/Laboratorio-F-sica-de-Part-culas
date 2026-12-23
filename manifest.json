@@ -1,0 +1,43 @@
+{
+  "id": "./index.html",
+  "name": "Laboratorio de Física de Partículas y Cuántica",
+  "short_name": "Lab Partículas",
+  "description": "Simulador interactivo y guiado de Cuerpo Negro, Cuántica, Átomo de Bohr, Modelo Estándar, Cámara de Niebla, Práctica/Examen 1.0–7.0 y Bitácora PDF.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "es-CL",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
